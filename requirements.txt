@@ -1,0 +1,38 @@
+# requirements.txt
+requests
+beautifulsoup4
+python-dotenv
+pandas
+urllib3
+lxml
+wikipedia-api
+
+streamlit
+plotly 
+matplotlib 
+seaborn
+# navigateur / selenium
+selenium
+webdriver-manager
+
+
+
+# utilitaires
+tldextract
+
+# optionnel mais recommandé
+python-dateutil
+faiss-cpu
+flask
+sentence-transformers
+flask-cors
+
+datasets
+google-api-python-client
+pytest
+langdetect
+peft
+transformers
+bitsandbytes
+accelerate
+torch
